@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-image: url(./obito.jpeg);
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+}
+
+li {
+    margin: 10px;
+    font-size: 20px;
+}
+
+input {
+    padding: 10px 10px 10px 50px;
+    color: rgb(100, 219, 26);
+    margin: 10px;
+}
